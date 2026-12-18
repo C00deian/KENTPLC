@@ -45,15 +45,15 @@ export default function MarketDetail() {
 
   // Hero backgrounds map for mock visuals
   const heroImages = {
-    'conventional-energy': 'arkmont-production-1-1_2025-10-13-172336_pslr.jpg',
+    'conventional-energy': '/original/WhatsApp Image 2026-12-16 at 22.36.35.jpeg',
     'renewables': 'arkmont-production-1-1_2025-10-13-172336_pslr.jpg',
-    'low-carbon-solutions': 'arkmont-production-1-1_2025-10-13-172336_pslr.jpg',
-    'process-chemicals': 'arkmont-production-1-1_2025-10-13-172336_pslr.jpg'
+    'low-carbon-solutions': '/original/WhatsApp Image 2026-12-16 at 22.36.35 (1).jpeg',
+    'process-chemicals': '/original/WhatsApp Image 2026-12-16 at 22.36.35 (1).jpeg'
   }
 
   const groupSlug = slugify(activeGroup.title)
-  const bgImageName = heroImages[groupSlug] || 'arkmont-production-1-1_2025-10-13-172336_pslr.jpg'
-  const bgUrl = `/images/${bgImageName}?q=82&auto=format&fit=crop&w=1800`
+  const bgImageName = heroImages[groupSlug] || '/images/arkmont-production-1-1_2025-10-13-172336_pslr.jpg'
+  const bgUrl = `${encodeURI(bgImageName)}?q=82&auto=format&fit=crop&w=1800`
 
   return (
     <main className="pt-[76px] lg:pt-[112px] bg-white">

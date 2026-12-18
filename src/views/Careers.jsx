@@ -5,7 +5,7 @@ import { Search, ArrowRight, ArrowUpRight, Briefcase, MapPin, X, Upload } from '
 
 const ASSET_BASE = '/images/'
 const getImage = (name, width = 1600) =>
-  `${ASSET_BASE}${name}?q=82&auto=format&fit=crop&w=${width}`
+  `${encodeURI(name.startsWith('/') ? name : `${ASSET_BASE}${name}`)}?q=82&auto=format&fit=crop&w=${width}`
 
 export default function Careers() {
   const [searchKeyword, setSearchKeyword] = useState('')
@@ -58,7 +58,7 @@ export default function Careers() {
       <section className="bg-[#282554] text-white py-24 px-[5.35vw] relative overflow-hidden">
         <div 
           className="absolute inset-0 bg-cover bg-center brightness-50"
-          style={{ backgroundImage: `url(${getImage('Hero-01.jpg')})` }}
+          style={{ backgroundImage: `url(${getImage('/original/WhatsApp Image 2026-12-16 at 23.08.55.jpeg')})` }}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#201e48] via-[#201e48]/30 to-transparent" />
         

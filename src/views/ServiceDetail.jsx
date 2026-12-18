@@ -45,17 +45,17 @@ export default function ServiceDetail() {
 
   // Hero backgrounds map for mock visuals
   const heroImages = {
-    'advisory-consulting': 'arkmont-production-1-1_2025-10-13-172336_pslr.jpg',
-    'engineering-project-delivery': 'arkmont-production-1-1_2025-10-13-172336_pslr.jpg',
-    'completions-commissioning-start-up': 'Safety-award.jpg',
-    'asset-performance-optimisation': 'Data-Centres-Middle-East.jpg',
-    'late-life-management-decommissioning': 'arkmont-production-1-1_2025-10-13-172336_pslr.jpg',
-    'training-competency': 'arkmont-production-1-1_2025-10-13-172336_pslr.jpg'
+    'advisory-consulting': '/original/WhatsApp Image 2026-12-16 at 23.08.55 (1).jpeg',
+    'engineering-project-delivery': '/original/WhatsApp Image 2026-12-16 at 22.59.55 (2).jpeg',
+    'completions-commissioning-start-up': '/original/WhatsApp Image 2026-12-16 at 23.08.55.jpeg',
+    'asset-performance-optimisation': '/original/WhatsApp Image 2026-12-16 at 22.59.55 (1).jpeg',
+    'late-life-management-decommissioning': '/original/WhatsApp Image 2026-12-16 at 22.36.35.jpeg',
+    'training-competency': '/original/WhatsApp Image 2026-12-16 at 23.08.55 (2).jpeg'
   }
 
   const groupSlug = slugify(activeGroup.title)
-  const bgImageName = heroImages[groupSlug] || 'arkmont-production-1-1_2025-10-13-172336_pslr.jpg'
-  const bgUrl = `/images/${bgImageName}?q=82&auto=format&fit=crop&w=1800`
+  const bgImageName = heroImages[groupSlug] || '/images/arkmont-production-1-1_2025-10-13-172336_pslr.jpg'
+  const bgUrl = `${encodeURI(bgImageName)}?q=82&auto=format&fit=crop&w=1800`
 
   return (
     <main className="pt-[76px] lg:pt-[112px] bg-white">

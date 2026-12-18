@@ -45,9 +45,9 @@ export const homeContent = {
     eyebrow: 'We are Arkmont',
     title: 'The energy within.',
     paragraphs: [
-      'We design, build, commission, maintain and optimise the energy assets that keep the world moving.',
-      'For more than 100 years, we’ve been driven by the energy within, the people, ideas and expertise that help our clients solve complex challenges safely and responsibly.',
-      'Today, we support conventional energy, low-carbon solutions and industrial infrastructure through advisory, engineering, EPC, EPCM, construction, commissioning, asset performance and decommissioning services.'
+      'Engineering Intelligence. Built for Industrial Reliability.Precision Engineering for the Future Energy Transition.We engineer, integrate, commission and optimize the critical systems that keep industries operating safely, efficiently and reliably.',
+      'Arkmont Technology delivers integrated Mechanical, Electrical, Instrumentation, Automation and Reliability Engineering solutions for critical industrial assets. Our capabilities span high-speed rotating equipment, electrical systems integration, process automation, condition monitoring and commissioning.',
+      'Supporting Energy, Oil & Gas, LNG, Power Generation, Steel plant,  Industrial Utilities and Critical Infrastructure, we bring together technical expertise and international EPCM field experience to improve asset performance, strengthen operational reliability and support projects across India and the Middle East.'
     ]
   },
   purpose: {

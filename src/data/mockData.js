@@ -1,5 +1,16 @@
 // Mock data for the Arkmont website clone
 
+export const clientImages = {
+  plant: '/original/WhatsApp Image 2026-12-16 at 22.36.35.jpeg',
+  plantEquipment: '/original/WhatsApp Image 2026-12-16 at 22.36.35 (1).jpeg',
+  rotatingEquipment: '/original/WhatsApp Image 2026-12-16 at 22.59.55.jpeg',
+  rotatingInspection: '/original/WhatsApp Image 2026-12-16 at 22.59.55 (1).jpeg',
+  rotatingTeam: '/original/WhatsApp Image 2026-12-16 at 22.59.55 (2).jpeg',
+  fieldTeam: '/original/WhatsApp Image 2026-12-16 at 23.08.55.jpeg',
+  fieldInspection: '/original/WhatsApp Image 2026-12-16 at 23.08.55 (1).jpeg',
+  fieldEquipment: '/original/WhatsApp Image 2026-12-16 at 23.08.55 (2).jpeg'
+}
+
 export const topNavigation = [
   { label: 'Who We Are', href: '/who-we-are' },
   { label: 'Sustainability. by Arkmont', href: '/sustainability' },
@@ -94,7 +105,7 @@ export const newsItems = [
     category: 'Project News',
     title: 'Arkmont awarded Construction Management Services contract by CABGOC in Angola',
     excerpt: 'Arkmont strengthens its relationship with CABGOC through integrated construction management.',
-    image: 'arkmont-production-1-1_2025-10-13-172336_pslr.jpg',
+    image: clientImages.fieldTeam,
     date: 'June 05, 2026'
   },
   {
@@ -108,14 +119,14 @@ export const newsItems = [
     category: 'Press Releases & Featured Stories',
     title: 'Arkmont appointed to support next phase of low carbon pipeline in the UK',
     excerpt: 'Our advisory team will deliver design services for regional CO2 networks.',
-    image: 'arkmont-production-1-1_2025-10-13-172336_pslr.jpg',
+    image: clientImages.plantEquipment,
     date: 'May 14, 2026'
   },
   {
     category: 'Insights & Opinions',
     title: 'Decarbonising the oil sands: a pathway to net-zero engineering',
     excerpt: 'A technical analysis of carbon capture technologies applicable to deep well operations.',
-    image: 'arkmont-production-1-1_2025-10-13-172336_pslr.jpg',
+    image: clientImages.rotatingEquipment,
     date: 'April 30, 2026'
   }
 ]
@@ -126,28 +137,28 @@ export const projectItems = [
     location: 'Estevan, Canada',
     category: 'Carbon Capture & Storage',
     description: "The world's first commercial-scale carbon capture project on a coal-fired power plant, capturing 1M tonnes of CO2 per year.",
-    image: 'arkmont-production-1-1_2025-10-13-172336_pslr.jpg'
+    image: clientImages.plant
   },
   {
     title: 'HyNet Low Carbon Hydrogen Cluster',
     location: 'North West England & North Wales',
     category: 'Hydrogen & Low Carbon',
     description: "Providing technology selection and engineering services for Cadent's hydrogen pipeline networks and distribution infrastructure.",
-    image: 'arkmont-production-1-1_2025-10-13-172336_pslr.jpg'
+    image: clientImages.plantEquipment
   },
   {
     title: 'LNG Canada Facility',
     location: 'Kitimat, Canada',
     category: 'Gas & LNG',
     description: "Integrated commissioning and PMC services for one of the largest energy investment projects in Canadian history.",
-    image: 'arkmont-production-1-1_2025-10-13-172336_pslr.jpg'
+    image: clientImages.rotatingTeam
   },
   {
     title: 'Viking CCS Concept Design',
     location: 'Humber Region, UK',
     category: 'Carbon Capture & Storage',
     description: "Conducting concept and feasibility designs for CO2 offshore transport and deep geological storage pipelines.",
-    image: 'arkmont-production-1-1_2025-10-13-172336_pslr.jpg'
+    image: clientImages.rotatingInspection
   },
 ]
 
@@ -156,9 +167,9 @@ export const homeContent = {
     eyebrow: 'We are Arkmont',
     title: 'The energy within.',
     paragraphs: [
-      'We design, build, commission, maintain and optimise the energy assets that keep the world moving.',
-      'For more than 100 years, we’ve been driven by the energy within, the people, ideas and expertise that help our clients solve complex challenges safely and responsibly.',
-      'Today, we support conventional energy, low-carbon solutions and industrial infrastructure through advisory, engineering, EPC, EPCM, construction, commissioning, asset performance and decommissioning services.'
+      'Engineering Intelligence. Built for Industrial Reliability.Precision Engineering for the Future Energy Transition.We engineer, integrate, commission and optimize the critical systems that keep industries operating safely, efficiently and reliably.',
+      'Arkmont Technology delivers integrated Mechanical, Electrical, Instrumentation, Automation and Reliability Engineering solutions for critical industrial assets. Our capabilities span high-speed rotating equipment, electrical systems integration, process automation, condition monitoring and commissioning.',
+      'Supporting Energy, Oil & Gas, LNG, Power Generation, Steel plant,  Industrial Utilities and Critical Infrastructure, we bring together technical expertise and international EPCM field experience to improve asset performance, strengthen operational reliability and support projects across India and the Middle East.'
     ]
   },
   purpose: {
@@ -225,7 +236,7 @@ export const whoWeAreData = {
   hero: {
     title: 'Who We Are',
     subtitle: 'Over 100 people strong, operating across 2+ countries, united by the energy within.',
-    image: 'arkmont-production-1-1_2025-10-13-172336_pslr.jpg'
+    image: clientImages.plant
   },
   overview: {
     title: 'A Global Powerhouse',
@@ -271,7 +282,7 @@ export const sustainabilityData = {
   hero: {
     title: 'Sustainability. by Arkmont',
     subtitle: 'Our commitment to a lower-carbon world through sustainable practices, people, and principles.',
-    image: 'arkmont-production-1-1_2025-10-13-172336_pslr.jpg'
+    image: clientImages.plantEquipment
   },
   pillars: [
     {

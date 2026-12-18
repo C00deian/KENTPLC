@@ -4,7 +4,7 @@ import { Search } from 'lucide-react'
 
 const ASSET_BASE = '/images/'
 const getImage = (name, width = 900) =>
-  `${ASSET_BASE}${name}?q=82&auto=format&fit=crop&w=${width}`
+  `${encodeURI(name.startsWith('/') ? name : `${ASSET_BASE}${name}`)}?q=82&auto=format&fit=crop&w=${width}`
 
 export default function NewsInsights() {
   const [filter, setFilter] = useState('All')

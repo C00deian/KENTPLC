@@ -7,7 +7,7 @@ import VideoModal from '../components/VideoModal'
 
 const ASSET_BASE = '/images/'
 const getImage = (name, width = 1600, ratio = '4:3') =>
-  `${ASSET_BASE}${name}?q=82&auto=format&fit=crop&crop=focalpoint&w=${width}&ar=${ratio.replace(':', '%3A')}&fp-x=0.5&fp-y=0.5`
+  `${encodeURI(name.startsWith('/') ? name : `${ASSET_BASE}${name}`)}?q=82&auto=format&fit=crop&crop=focalpoint&w=${width}&ar=${ratio.replace(':', '%3A')}&fp-x=0.5&fp-y=0.5`
 
 export default function Home() {
   const [videoOpen, setVideoOpen] = useState(false)
@@ -82,7 +82,7 @@ export default function Home() {
           <div 
             className="hero-bg"
             style={{ 
-              backgroundImage: `url(${getImage('Hero-01.jpg', 2200, '16:9')})`
+              backgroundImage: `url(${getImage('/original/WhatsApp Image 2026-12-16 at 22.36.35.jpeg', 2200, '16:9')})`
             }}
           />
           <div className="hero-shade" />
@@ -122,7 +122,7 @@ export default function Home() {
             aria-label="Play our purpose film"
           >
             <img 
-              src={getImage('videothumb_website-1.jpg', 1800, '16:9')} 
+              src={getImage('/original/WhatsApp Image 2026-12-16 at 23.08.55.jpeg', 1800, '16:9')} 
               alt="Arkmont people"
             />
             <span className="play">▶</span>
@@ -135,7 +135,7 @@ export default function Home() {
           <div className="what-grid">
             <div className="what-image reveal">
               <img 
-                src={getImage('arkmont-production-1-1_2025-10-13-172336_pslr.jpg', 1200, '3:4')}
+                src={getImage('/original/WhatsApp Image 2026-12-16 at 23.08.55 (1).jpeg', 1200, '3:4')}
                 alt="Arkmont engineer"
               />
             </div>
@@ -183,7 +183,7 @@ export default function Home() {
           </div>
           <div className="transition-img reveal">
             <img 
-              src={getImage('arkmont-production-1-1_2025-10-13-172336_pslr.jpg', 1600, '4:3')}
+              src={getImage('/original/WhatsApp Image 2026-12-16 at 22.36.35 (1).jpeg', 1600, '4:3')}
               alt="Energy transition landscape" 
             />
           </div>
@@ -224,7 +224,7 @@ export default function Home() {
         <section className="careers" id="careers">
           <div className="career-photo">
             <img 
-              src={getImage('arkmont-production-1-1_2025-10-13-172336_pslr.jpg', 1600, '4:3')}
+              src={getImage('/original/WhatsApp Image 2026-12-16 at 23.08.55 (2).jpeg', 1600, '4:3')}
               alt="Arkmont colleagues"
             />
           </div>
